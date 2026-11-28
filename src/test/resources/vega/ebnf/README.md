@@ -42,9 +42,6 @@ File names follow `Enn.xx-<slug>.puml`; all files and their SVG references are f
 | E10 — Unicode identifiers | E10.01 | `E10.01-unicode-identifiers.puml` | Accented identifiers are accepted and rendered | [QA-17145](https://forum.plantuml.net/17145/ebnf-allow-accentuated-unicode-char-ebnf-meta-identifier-rule) |
 | E11 — Except/restriction | E11.01 | `E11.01-except-symbol.puml` | A character range and a rule exclusion render correctly | [QA-16735](https://forum.plantuml.net/16735/ebnf-allow-full-restriction-management-with-except-symbol) |
 
-> [!NOTE]
-> The syntax shown in the source documentation for configuring `special-sequence-symbol`, `repetition-symbol`, and `except-symbol` is not currently accepted by the EBNF parser. The related tests cover the corresponding default tokens (`?`, `*`, and `-`), but not those configuration declarations.
-
 ## Execution notes
 
 - Run `test.vega.VegaTest` from the repository root.
