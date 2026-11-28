@@ -34,7 +34,7 @@ File names follow `Enn.xx-<slug>.puml`; all files and their SVG references are f
 | E03 — Special sequences | E03.01 | `E03.01-special-sequences.puml` | ISO-style, Unicode, and empty special sequences | [QA-16781](https://forum.plantuml.net/16781/allow-special-sequence-management-special-sequence-symbol) |
 | E04 — Full repetition | E04.01 | `E04.01-full-repetition.puml` | Repetition counts on terminals, rules, and optional/repeated expressions | [QA-16750](https://forum.plantuml.net/16750/ebnf-allow-full-repetition-management-with-repetition-symbol) |
 | E05 — Drawing modes | E05.01 | `E05.01-expanded-mode.puml` | Expanded repetition rendering (default) | [QA-16529](https://forum.plantuml.net/16529/could-we-add-syntax-diagrams) |
-|  | E05.02 | `E05.02-compact-mode.puml` | Compact rendering selected with `!pragma compact` | [QA-16692](https://forum.plantuml.net/16692/ebnf-theo-as-default), [GH-1585](https://github.com/plantuml/plantuml/issues/1585) |
+|  | E05.02 | `E05.02-compact-mode.puml` | Compact rendering selected with `!pragma compact` | [QA-16692](https://forum.plantuml.net/16692/ebnf-theo-as-default), [GH-1585](https://github.com/plantuml/plantuml/commit/5bbb5a8d27e56db31aec97617edfbda6e3082703) |
 | E06 — Comments and notes | E06.01 | `E06.01-comments.puml` | Rule notes, inline notes, and an empty rule | — |
 | E07 — Global style | E07.01 | `E07.01-style.puml` | EBNF elements and notes use the configured colors | [QA-16529](https://forum.plantuml.net/16529/could-we-add-syntax-diagrams) |
 | E08 — Rerouted arrows | E08.01 | `E08.01-rerouted-arrows.puml` | Rerouted lines retain arrow heads | [GH-1585](https://github.com/plantuml/plantuml/commit/5bbb5a8d27e56db31aec97617edfbda6e3082703) |
