@@ -11,5 +11,4 @@ new-line = { ? ISO 6429 character Carriage Return ? },
 { ? ISO 6429 character Carriage Return ? };
 
 unicode-tab = ?Unicode U+0009?;
-empty-special = ??;
 @endebnf
